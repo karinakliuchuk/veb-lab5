@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Робота з API: Список постів</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Список постів</h1>
+
+    <div style="margin-bottom: 20px;">
+        <input type="text" id="searchInput" placeholder="Пошук по заголовку..." title="Пошук по заголовку (фільтрація на клієнті)">
+        <button id="loadBtn">Оновити пости</button>
+    </div>
+
+    <div id="result">
+        <p class="loading">Натисніть кнопку або очікуйте завантаження...</p>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,64 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+/* Стилі стану */
+.loading { 
+    color: #ff0000; 
+    font-style: italic; 
+}
+.error { 
+    color: #dc3545; 
+}
+
+/* Стилі кнопки */
+button {
+    background: #440000;
+    color: rgb(255, 255, 255);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-left: 10px;
+}
+button:hover { 
+    background: #320000; 
+}
+button:disabled { 
+    background: #ccc; 
+    cursor: not-allowed; 
+}
+
+/* Стилі для поля пошуку */
+#searchInput {
+    padding: 10px;
+    width: 300px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+/* Стилі для таблиці */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    border: 1px solid #000000;
+    padding: 12px;
+    text-align: left;
+    vertical-align: top;
+}
+
+th {
+    background-color: #afa1a1;
+}
+
+tr:nth-child(even) {
+    background-color: #f4f4f4;
+}
